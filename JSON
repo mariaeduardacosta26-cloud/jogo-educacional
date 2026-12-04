@@ -1,0 +1,16 @@
+{
+  "slug": "cobra-matematica",
+  "title": "Cobra Matemática",
+  "author": "Estudante",
+  "authorClass": "Ensino Fundamental 2",
+  "discipline": "Matemática",
+  "grades": ["6º ano", "7º ano", "8º ano", "9º ano"],
+  "tags": ["matemática", "cálculo mental", "operações", "cobrinha"],
+  "description": "Guie a cobrinha pelo laboratório digital para comer apenas os resultados corretos das operações matemáticas.",
+  "instructions": "Use as setas do teclado (ou os botões na tela) para guiar a cobrinha até o número que resolve a conta mostrada no topo. Desvie dos números errados e das paredes!",
+  "duration": "3 min",
+  "version": "1.0.0",
+  "entry": "index.html",
+  "cover": "cover.svg",
+  "createdAt": "2026-12-04"
+}

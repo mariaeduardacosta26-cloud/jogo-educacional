@@ -1,0 +1,67 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no">
+  <title>Cobra Matemática</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <main class="container-jogo" id="app">
+    <!-- Cabeçalho com informações da partida -->
+    <header class="cabecalho">
+      <div class="info-grupo">
+        <span class="etiqueta">Rodada</span>
+        <strong id="texto-rodada">1 / 8</strong>
+      </div>
+      <div class="info-grupo">
+        <span class="etiqueta">Pontos</span>
+        <strong id="texto-pontos">0</strong>
+      </div>
+      <div class="info-grupo">
+        <span class="etiqueta">Vidas</span>
+        <strong id="texto-vidas">❤️❤️❤️</strong>
+      </div>
+      <button id="botao-tema" class="botao-icone" aria-label="Alternar tema claro ou escuro" title="Mudar cor do fundo">
+        🌓
+      </button>
+    </header>
+
+    <!-- Painel que mostra a conta atual -->
+    <section class="painel-conta" aria-live="polite">
+      <span class="instrucao-curta">Coma o resultado de:</span>
+      <h1 id="texto-conta">Pronto?</h1>
+    </section>
+
+    <!-- Área onde a cobrinha anda -->
+    <div class="area-tabuleiro">
+      <canvas id="tela-jogo" width="400" height="400" aria-label="Tabuleiro do jogo da cobrinha"></canvas>
+      
+      <!-- Mensagem rápida de acerto ou erro -->
+      <div id="aviso-feedback" class="aviso-feedback oculto" role="status" aria-live="assertive"></div>
+
+      <!-- Tela inicial e de fim de jogo por cima do tabuleiro -->
+      <div id="tela-sobreposicao" class="sobreposicao">
+        <h2 id="titulo-sobreposicao">Cobra Matemática</h2>
+        <p id="descricao-sobreposicao">
+          Guie a cobrinha até o número que resolve a conta. Cuidado para não comer o número errado nem bater nas paredes!
+        </p>
+        <div id="resumo-final" class="resumo-final oculto"></div>
+        <button id="botao-iniciar" class="botao-principal">Começar Jogo</button>
+      </div>
+    </div>
+
+    <!-- Controles grandes para celular e tablet (mínimo 44px) -->
+    <nav class="controles-celular" aria-label="Controles de direção">
+      <button class="botao-direcao cima" data-direcao="CIMA" aria-label="Mover para cima">▲</button>
+      <div class="linha-meio">
+        <button class="botao-direcao esquerda" data-direcao="ESQUERDA" aria-label="Mover para esquerda">◀</button>
+        <button class="botao-direcao baixo" data-direcao="BAIXO" aria-label="Mover para baixo">▼</button>
+        <button class="botao-direcao direita" data-direcao="DIREITA" aria-label="Mover para direita">▶</button>
+      </div>
+    </nav>
+  </main>
+
+  <script src="game.js"></script>
+</body>
+</html>
